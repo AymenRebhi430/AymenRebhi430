@@ -18,7 +18,7 @@ IT Engineer specialising in Data Science, based in Remagen, Germany. I work on f
 ## Highlights
 
 - 📈 Sales and inventory forecasting for 500+ products, approx. **8% MAPE**
-- 📊 Real-time Plotly Dash dashboard saving approx. **5 reporting hours per week**
+- 📊 Real-time Analytics
 - 🤖 Recommendation system and RAG chatbot for a course platform with 1,000+ users
 - 🚗 Number plate recognition trained on 900,000+ images, **93% overall accuracy**
 
