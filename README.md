@@ -1,97 +1,71 @@
 <div align="center">
 <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
 <h1>Aymen Rebhi</h1>
-<p><b>Data Scientist | Machine Learning Enthusiast | Data Explorer · Hello, I'm Aymen Rebhi – a passionate data scientist</b></p>
-<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Jupyter%20Notebook%20%C2%B7%20Python%20%C2%B7%20C%20%C2%B7%20Shell" alt="" /></a></p>
-<p><a href="https://github.com/aymenrebhi430"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
-<p><img src="https://komarev.com/ghpvc/?username=aymenrebhi430&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/aymenrebhi430?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/aymenrebhi430?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
+<p><b>Data Scientist | Machine Learning Engineer</b></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Forecasting+%26+Analytics;Machine+Learning+%26+Computer+Vision;LLMs+%26+RAG+Applications" alt="Forecasting and analytics, machine learning and computer vision, LLMs and RAG applications" /></a></p>
+<p><a href="https://www.linkedin.com/in/aymen-rebhi"><img src="https://img.shields.io/badge/LinkedIn-Connect-7c3aed?style=for-the-badge&labelColor=1e1b4b" alt="LinkedIn" /></a>
+<a href="mailto:aymen.reebhii@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7c3aed?style=for-the-badge&labelColor=1e1b4b&logo=gmail&logoColor=white" alt="Email" /></a></p>
 </div>
 
 ## About
 
-<table>
-<tbody>
-<tr><td align="left"><b>Core stack</b></td><td align="left">Jupyter Notebook · Python · C · Shell · Dockerfile</td></tr>
-<tr><td align="left"><b>On GitHub</b></td><td align="left">5 repositories · 0 stars · 0 contributions this year</td></tr>
-</tbody>
-</table>
+IT Engineer specialising in Data Science, based in Remagen, Germany. I work on forecasting models, dashboards, data pipelines and AI applications.
+
+- 💼 **Junior Data Scientist** at A.C.C (since Dec 2024)
+- 🎓 **IT Engineering Degree, Data Science**, ESPRIT (2021–2024)
+- 🌍 Arabic (native), French (bilingual), English (full professional), German (C1)
+
+## Highlights
+
+- 📈 Sales and inventory forecasting for 500+ products, approx. **8% MAPE**
+- 📊 Real-time Plotly Dash dashboard saving approx. **5 reporting hours per week**
+- 🤖 Recommendation system and RAG chatbot for a course platform with 1,000+ users
+- 🚗 Number plate recognition trained on 900,000+ images, **93% overall accuracy**
 
 ## Featured projects
 
-### <a href="https://github.com/AymenRebhi430/testVIVIA">testVIVIA</a>
+### [Predictive Maintenance: Bearing Fault Detection](https://github.com/AymenRebhi430/predictive-maintenance-bearing-fault)
 
-technical assessment
+Separates healthy from faulty vibration signals, evaluated on a hold-out set using detection and false alarm rates.
 
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">Python</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AymenRebhi430/testVIVIA">testVIVIA</a></td></tr>
-</tbody>
-</table>
+`Python` `Machine Learning` `Signal Processing`
 
-### <a href="https://github.com/AymenRebhi430/Reverse-Vending-Machine">Reverse-Vending-Machine</a>
+### [Reverse Vending Machine](https://github.com/AymenRebhi430/Reverse-Vending-Machine)
 
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">Jupyter Notebook</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AymenRebhi430/Reverse-Vending-Machine">Reverse-Vending-Machine</a></td></tr>
-</tbody>
-</table>
+AI prototype that recognises and classifies beverage containers for smarter recycling.
 
-### <a href="https://github.com/AymenRebhi430/predictive-maintenance-bearing-fault">predictive-maintenance-bearing-fault</a>
+`Python` `Computer Vision` `Flutter` `.NET`
 
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">Python</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AymenRebhi430/predictive-maintenance-bearing-fault">predictive-maintenance-bearing-fault</a></td></tr>
-</tbody>
-</table>
+### Graph-Based Recommendation System
 
-### <a href="https://github.com/AymenRebhi430/github-final-project-">github-final-project-</a>
+Combines graph neural networks and NLP for project risk management.
 
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">Shell</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AymenRebhi430/github-final-project-">github-final-project-</a></td></tr>
-</tbody>
-</table>
+`GNN` `LLMs` `Flask`
 
 ## Skills
 
-### Languages
+**Languages & Web**
 
-<p><img src="https://skillicons.dev/icons?i=python,c,bash&theme=dark&perline=12" alt="Python, C, Shell" /></p>
+<img src="https://skillicons.dev/icons?i=python,java,cs,js,html,css,bash&theme=dark" alt="Python, Java, C#, JavaScript, HTML, CSS, Shell" />
 
-### Cloud, DevOps &amp; Tooling
+**AI & ML**
 
-<p><img src="https://skillicons.dev/icons?i=docker&theme=dark&perline=12" alt="Dockerfile" /></p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" alt="TensorFlow, PyTorch" />
 
-### AI &amp; ML
+`Time-series forecasting` `Computer Vision` `NLP` `LLMs` `RAG` `LangChain`
 
-<p><img src="https://skillicons.dev/icons?i=jupyter&theme=dark&perline=12" alt="Jupyter Notebook" /></p>
+**Data, Cloud & Tools**
 
-## GitHub activity
+<img src="https://skillicons.dev/icons?i=postgres,mysql,kafka,aws,docker,flask,spring,dotnet,flutter&theme=dark" alt="PostgreSQL, MySQL, Kafka, AWS, Docker, Flask, Spring Boot, .NET, Flutter" />
 
-<table>
-<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
-<tbody>
-<tr><td align="right">0</td><td align="right">0 days</td><td align="right">0 days</td><td align="right">0</td><td align="right">5</td></tr>
-</tbody>
-</table>
+`Apache Airflow` `Plotly Dash` `CI/CD` `Odoo ERP` `n8n`
 
-<sub>Top languages</sub><br />
-<b>Jupyter Notebook</b> 96% &nbsp;·&nbsp; <b>Python</b> 4%
+## Certifications
 
-## Contact
-
-<a href="https://github.com/aymenrebhi430">GitHub</a>
+- Real Time Analytics with SAP HANA, SkillUp (2026)
+- Development Tools on SAP HANA, Packt (2026)
+- ETL with Shell, Airflow and Kafka, IBM (2025)
+- Transformers and AI for Anomaly Detection, NVIDIA (2023)
+- Deep Learning and NLP, DeepLearning.AI (2023)
 
 <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
-
-<sub>Résumé README · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aymenrebhi430">GitSkins</a></sub>
